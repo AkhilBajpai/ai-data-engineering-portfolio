@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env
+.portfolio_state.json
+node_modules/
+dist/
+
+# Generator infrastructure — not part of the public portfolio
+run_day.py
+personal_git_commit
+days/
+hooks/
+code_day_*/
